@@ -1,13 +1,8 @@
-name: Build Debug APK
-on: [push, workflow_dispatch]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout My Fork
+      - name: Checkout PipePipeClient
         uses: actions/checkout@v4
         with:
           repository: Ahmad0a/PipePipeClient
+          ref: feat-yt-temp-playlist
           path: PipePipeClient
 
       - name: Checkout PipePipeExtractor
