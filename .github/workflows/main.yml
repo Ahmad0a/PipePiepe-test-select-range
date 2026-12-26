@@ -8,7 +8,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Ahmad0a/PipePipeClient
-          ref: feat-yt-temp-playlist
+          ref: feat-playlist-progress
           path: PipePipeClient
 
       - name: Checkout PipePipeExtractor
